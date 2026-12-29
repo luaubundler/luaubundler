@@ -1,4 +1,4 @@
-# Luaubundler | v0.0.1a-cpp
+# Luaubundler | v1.0.0a-cpp
 
 **A Luau bundler written in C++20.**
 
@@ -21,12 +21,9 @@ If you encounter any bugs, have suggestions, or need support, join the [Discord 
 - **Build Information** – Generated output includes build metadata such as the bundler version, build date, execution time and optimisation mode.
 
 ## Macros
-
 Luaubundler includes a custom macro system that provides additional functionality during bundling.
 
-For detailed macro documentation, usage examples and explanations, visit the [Luaubundler GitBook](https://luaubundler.gitbook.io/luaubundler-docs/).
-
-**Note:** The GitBook currently documents the original Lua implementation. Some information may differ from the C++ rewrite (`v0.0.1a-cpp`).
+For detailed macro documentation, usage examples and explanations, visit the [Luaubundler GitBook](https://luaubundler.gitbook.io/documentation/).
 
 ---
 
@@ -47,7 +44,7 @@ For building from source:
 Clone the repository:
 
 ```bash
-git clone https://github.com/swiftdev/luaubundler-cpp.git
+git clone https://github.com/luaubundler/luaubundler.git
 cd luaubundler
 ```
 
