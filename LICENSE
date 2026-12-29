@@ -1,0 +1,140 @@
+# Luaubundler Custom Source-Available Licence
+
+**Version 1.0 — December 2026**
+
+Copyright (c) 2026 SwiftDev
+
+All rights reserved, subject to the permissions expressly granted below.
+
+## 1. Definitions
+
+For the purposes of this licence:
+
+**"Software"** refers to Luaubundler, including its source code, compiled binaries, documentation, configuration files, and associated materials distributed as part of the project.
+
+**"Original Software"** refers to the unmodified version of Luaubundler distributed by the copyright holder.
+
+**"Modified Software"** refers to any modified version, adaptation, fork, or derivative work based on the Software.
+
+**"Generated Output"** refers to any code, files, bundles, or other materials produced using the Software, including Luau scripts and bundled applications.
+
+**"Copyright Holder"** refers to the individual or entity holding the copyright to the Software.
+
+**"You"** refers to any individual or legal entity using, modifying, or distributing the Software.
+
+**"Commercial Use"** refers to use primarily intended for or directed toward commercial advantage, monetary compensation, or the generation of revenue.
+
+## 2. Grant of Permission
+
+Subject to compliance with this licence, the Copyright Holder grants You a worldwide, royalty-free, non-exclusive, non-transferable licence to:
+
+- Download and use the Software for personal and non-commercial purposes.
+- View, study, and inspect the Software's source code.
+- Modify, adapt, and create derivative works based on the Software.
+- Distribute the Original Software or Modified Software free of charge, subject to the conditions in this licence.
+
+These permissions do not grant any right to commercially exploit the Software itself.
+
+## 3. Redistribution Requirements
+
+You may redistribute the Original Software or Modified Software provided that:
+
+1. Redistribution is entirely free of charge.
+2. The original copyright notice is retained.
+3. A copy of this licence is included with the redistributed Software.
+4. Appropriate credit is given to the original Luaubundler project.
+5. Any modifications are clearly identified as modifications and must not be falsely represented as the original, unmodified Software.
+6. You do not imply endorsement, sponsorship, or affiliation with the Copyright Holder without express permission.
+
+Redistribution may take place through source-code repositories, forks, personal websites, or other distribution platforms, provided these conditions are satisfied.
+
+## 4. Prohibition of Commercial Exploitation
+
+You may not, without prior written permission from the Copyright Holder:
+
+- Sell the Original Software or any Modified Software.
+- Charge money for access to, downloads of, or copies of the Software.
+- Offer the Software or Modified Software as a paid product or service.
+- Include the Software or Modified Software in a commercial product or service where the Software itself is being commercially exploited.
+- License, sublicense, or otherwise commercially distribute the Software for monetary compensation.
+- Use the Software itself as a paid service, including offering paid access to its bundling functionality.
+
+This restriction applies to both the Original Software and all Modified Software, regardless of the extent of modifications.
+
+## 5. Generated Output and Commercial Distribution
+
+**This section is an explicit exception to the restrictions in Section 4.**
+
+Generated Output produced using Luaubundler is not subject to the non-commercial restrictions imposed on the Software by this licence, solely because it was generated using Luaubundler.
+
+You are expressly permitted to:
+
+- Use Generated Output in personal, educational, and commercial projects.
+- Sell, license, distribute, and commercially exploit Generated Output.
+- Include Generated Output in paid applications, games, products, services, and other commercial works.
+- Distribute Generated Output without requiring recipients to obtain Luaubundler.
+- Modify Generated Output and apply separate licensing terms to Your own work.
+
+No attribution to Luaubundler is required in Generated Output or products incorporating it, although attribution is appreciated.
+
+This exception does not grant You ownership of the Software or permission to redistribute the Software itself commercially.
+
+Generated Output may contain third-party code, libraries, or materials. This section does not override any separate licensing obligations applicable to those materials.
+
+## 6. Attribution
+
+When redistributing the Original Software or Modified Software, You must provide appropriate attribution to the original project.
+
+The following attribution is acceptable:
+
+"Luaubundler — Copyright (c) 2026 SwiftDev. Original project: https://github.com/swiftdev/luaubundler"
+
+You may add Your own copyright notices for Your modifications, provided that the original copyright notice remains intact.
+
+## 7. Ownership and Intellectual Property
+
+The Software remains the intellectual property of the Copyright Holder and its respective contributors.
+
+This licence does not transfer ownership of the Software, its source code, branding, name, logo, or other intellectual property.
+
+You may not claim authorship of the Original Software or represent Your Modified Software as an official release of Luaubundler.
+
+The Luaubundler name, logo, and branding are not licensed for unrestricted commercial use by this agreement.
+
+## 8. Third-Party Components
+
+Luaubundler may incorporate, depend upon, or distribute third-party software and libraries.
+
+Such components remain subject to their respective licences and terms.
+
+Nothing in this licence overrides, replaces, or restricts the permissions granted by the applicable licences of third-party components.
+
+You are responsible for complying with the licensing requirements of those components when using or redistributing them.
+
+## 9. Termination
+
+Any rights granted under this licence terminate automatically if You materially violate its terms.
+
+Upon termination, You must cease any activity that is not authorised by this licence.
+
+The Copyright Holder may, at its discretion, restore Your permissions following correction of the violation.
+
+Termination does not automatically invalidate permissions previously granted to recipients who are independently complying with this licence.
+
+## 10. No Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+
+THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF, INABILITY TO USE, MODIFICATION OF, OR DISTRIBUTION OF THE SOFTWARE, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
+
+## 11. No Additional Rights
+
+Except for the permissions expressly granted in this licence, no additional rights or permissions are granted, whether by implication, estoppel, or otherwise.
+
+The Copyright Holder reserves the right to distribute the Software under different licensing terms or grant additional permissions to individual parties.
+
+## 12. Acceptance
+
+By using, modifying, or distributing the Software, You acknowledge that You have read, understood, and agreed to the terms of this licence.
+
+If You do not agree to these terms, You may not exercise the permissions granted under this licence.
