@@ -127,7 +127,7 @@ Luaubundler uses the following third-party projects:
 - [nlohmann/json](https://github.com/nlohmann/json) – JSON parsing.
 - [Tempr](https://github.com/swiftdev/Tempr) – Luau formatting and minification.
 
-See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party licensing information.
+See [notices.md](notices.md) for third-party licensing information.
 
 ---
 
