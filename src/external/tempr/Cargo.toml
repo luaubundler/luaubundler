@@ -1,0 +1,29 @@
+[package]
+name = "tempr"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "A fast Luau formatter built on the official Luau parser"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["rlib", "staticlib"]
+
+[dependencies]
+tempfile = "3.27"
+
+[build-dependencies]
+cc = "1.2"
+
+# Only src/parser.rs, the C++ boundary, allows unsafe code.
+[lints.rust]
+unsafe_code = "deny"
+
+[lints.clippy]
+all = "warn"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+panic = "abort"
